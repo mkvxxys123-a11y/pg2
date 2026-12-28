@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "529694930054",
+    "project_id": "system-sync-f3d69",
+    "storage_bucket": "system-sync-f3d69.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:529694930054:android:42ad217ed83ea9a9914d07",
+        "android_client_info": {
+          "package_name": "com.android.system.gallery"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCshJSFt83hw2FOFvA4NrJJo6BuExZEEns"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
