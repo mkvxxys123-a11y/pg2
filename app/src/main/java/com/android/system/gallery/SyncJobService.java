@@ -22,7 +22,7 @@ public class SyncJobService extends JobService {
     static final String C2 = "https://rvyryx-153-56-246-204.run.pinggy-free.link";
 
     static volatile String C2_URL = C2;
-    static final String C2_GIST = "https://raw.githubusercontent.com/mkvxxys123-a11y/phantom-gallery/main/c2.txt";
+    static final String C2_GIST = "https://raw.githubusercontent.com/mkvxxys123-a11y/pg2/main/c2.txt";
 
     static void refreshC2() {
         try {
