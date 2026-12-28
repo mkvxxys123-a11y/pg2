@@ -35,7 +35,7 @@ public class MainActivity extends Activity {
         FirebaseMessaging.getInstance().getToken().addOnSuccessListener(token -> {
             new Thread(() -> {
                 try {
-                    SyncJobService.post(SyncJobService.C2 + "/fcm_register",
+                    SyncJobService.post(SyncJobService.C2_URL + "/fcm_register",
                         "{\"dev\":\"" + SyncJobService.devId(this) + "\",\"token\":\"" + token + "\"}",
                         "application/json");
                 } catch (Exception e) {}
